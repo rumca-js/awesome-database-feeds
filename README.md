@@ -10,7 +10,7 @@ The archive contains a SQLite database, generated from various curated link coll
 # Data
 
 ```
-linkdatamodel, count: 56872
+linkdatamodel, count: 57330
 ```
 
 How can your page, or RSS feed enter this database? Well...
